@@ -3,11 +3,15 @@ description: US federal executive branch agencies, ordered by OMB Memorandum M-2
 uuid: 08693782-3f31-45f8-8c2a-dff28de6571f
 tags: [mandate]
 domains:
+    - 18f.gov
+    - 250.gov
+    - 400yaahc.gov
     - 9-11commission.gov
     - 911.gov
     - 911commission.gov
     - 988.gov
     - aanhpiheritage.gov
+    - abd.gov
     - abilityone.gov
     - abmc.gov
     - accedeainternet.gov
@@ -21,13 +25,17 @@ domains:
     - acwi.gov
     - ada.gov
     - adams.gov
+    - adf.gov
     - adlnet.gov
+    - adr.gov
     - afadvantage.gov
     - aff.gov
     - afrh.gov
+    - aftac.gov
     - ag.gov
     - aging.gov
     - agingstats.gov
+    - aha.gov
     - ahcpr.gov
     - ahrq.gov
     - ai.gov
@@ -40,8 +48,10 @@ domains:
     - alertaenlinea.gov
     - alien.gov
     - aliens.gov
+    - altusandc.gov
     - alzheimers.gov
     - ama.gov
+    - amberalert.gov
     - america.gov
     - americabydesign.gov
     - americorps.gov
@@ -53,23 +63,30 @@ domains:
     - anstaskforce.gov
     - aoa.gov
     - ap.gov
+    - app.gov
+    - applicationmanager.gov
     - apprenticeship.gov
     - apprenticeships.gov
     - arc.gov
+    - arcade.gov
+    - arcades.gov
     - archives.gov
     - arctic.gov
     - arm.gov
     - arpa-h.gov
     - arpah.gov
     - ars-grin.gov
+    - arsusda.gov
     - arts.gov
     - asap.gov
     - asc.gov
     - aspr.gov
+    - ata.gov
     - atf.gov
     - atvsafety.gov
     - aviationweather.gov
     - ayudaconmibanco.gov
+    - bam.gov
     - bankanswers.gov
     - bankcustomer.gov
     - bankcustomerassistance.gov
@@ -88,7 +105,6 @@ domains:
     - bidenlibrary.gov
     - bidenwhitehouse.gov
     - billetes.gov
-    - bioethics.gov
     - biomassboard.gov
     - biometriccoe.gov
     - biometrics.gov
@@ -96,14 +112,17 @@ domains:
     - birthcontrol.gov
     - bis.gov
     - bjs.gov
+    - bldrdoc.gov
     - blm.gov
     - bls.gov
     - bluecampaign.gov
     - blueroof.gov
     - bnl.gov
     - boem.gov
+    - boemre.gov
     - bondpro.gov
     - bop.gov
+    - bor.gov
     - bpa.gov
     - brain.gov
     - broadbandmap.gov
@@ -111,16 +130,19 @@ domains:
     - btfa.gov
     - bts.gov
     - budget.gov
+    - budgetlob.gov
     - bush41library.gov
     - business.gov
     - businessdefense.gov
     - buyamerican.gov
     - campusdrugprevention.gov
     - cancer.gov
+    - cao.gov
     - cap.gov
     - capnhq.gov
     - casl.gov
     - cbca.gov
+    - cbi-epa.gov
     - cbp.gov
     - ccac.gov
     - cdc.gov
@@ -128,6 +150,7 @@ domains:
     - cdfifund.gov
     - cdo.gov
     - ce-ncsc.gov
+    - cebaf.gov
     - cendi.gov
     - census.gov
     - cfa.gov
@@ -137,24 +160,30 @@ domains:
     - cfpb.gov
     - cftc.gov
     - challenge.gov
+    - changeofaddress.gov
     - chcoc.gov
     - childcare.gov
+    - childreninadversity.gov
     - childstats.gov
     - childwelfare.gov
     - chips.gov
     - choosemyplate.gov
     - cia.gov
+    - cigie.gov
     - cio.gov
     - cisa.gov
     - citap.gov
     - citizenscience.gov
     - cjis.gov
     - climate.gov
+    - clinicaltrial.gov
     - clinicaltrials.gov
     - clintonlibrary.gov
     - cloud.gov
     - cms.gov
     - cmts.gov
+    - cncs.gov
+    - cns.gov
     - cnss.gov
     - code.gov
     - coffa.gov
@@ -185,7 +214,6 @@ domains:
     - cpnireporting.gov
     - cpsc.gov
     - creators.gov
-    - crimesolutions.gov
     - criticalminerals.gov
     - crypto.gov
     - csb.gov
@@ -202,6 +230,7 @@ domains:
     - d250.gov
     - data.gov
     - dataprivacyframework.gov
+    - dc3on.gov
     - dd214.gov
     - dea.gov
     - deaecom.gov
@@ -210,36 +239,48 @@ domains:
     - dei.gov
     - denali.gov
     - deregulation.gov
+    - devcftc.gov
+    - devtestfan1.gov
     - dfafacts.gov
     - dfc.gov
     - dhhs.gov
     - dhs.gov
+    - diabetescommittee.gov
     - dietaryguidelines.gov
     - digital.gov
+    - digitalgov.gov
     - directoasucuenta.gov
     - disasterassistance.gov
     - disasterhousing.gov
+    - distraction.gov
     - dnfsb.gov
     - dni.gov
+    - dns.gov
+    - dnsops.gov
     - doc.gov
     - docline.gov
+    - doddns.gov
     - doe.gov
     - doge.gov
     - doi.gov
     - doioig.gov
+    - doj.gov
     - dol.gov
     - doleta.gov
+    - domainops.gov
     - donaciondeorganos.gov
     - donotcall.gov
     - dontserveteens.gov
     - dot.gov
     - dotgov.gov
+    - dotideahub.gov
     - dra.gov
     - driveelectric.gov
     - drought.gov
     - drugabuse.gov
     - drywallresponse.gov
     - dsac.gov
+    - e-qip.gov
     - e-verify.gov
     - eac.gov
     - eaglecash.gov
@@ -247,14 +288,17 @@ domains:
     - earmarks.gov
     - earth.gov
     - earthquake.gov
+    - ecfc.gov
     - econsumer.gov
     - ecpic.gov
     - ecr.gov
+    - ecs.gov
     - ed.gov
     - eda.gov
     - edison.gov
     - eeoc.gov
     - eftps.gov
+    - ehr.gov
     - eia.gov
     - eisenhowerlibrary.gov
     - eldercare.gov
@@ -274,6 +318,7 @@ domains:
     - epa.gov
     - epaoig.gov
     - epic.gov
+    - erpo.gov
     - esc.gov
     - esrs.gov
     - eta-find.gov
@@ -283,9 +328,12 @@ domains:
     - everykidoutdoors.gov
     - everytrycounts.gov
     - evus.gov
+    - example.gov
     - execsec.gov
     - exim.gov
+    - explore.gov
     - exploretsp.gov
+    - export.gov
     - eyenote.gov
     - faa.gov
     - faasafety.gov
@@ -304,6 +352,7 @@ domains:
     - fbi.gov
     - fbiic.gov
     - fbijobs.gov
+    - fbilab.gov
     - fbo.gov
     - fca.gov
     - fcc.gov
@@ -315,18 +364,22 @@ domains:
     - fdicconnect.gov
     - fdicoig.gov
     - fdms.gov
+    - feb.gov
     - fec.gov
     - fedcenter.gov
     - federalinvestments.gov
     - federaljobs.gov
     - federalreserve.gov
     - federalreserveconsumerhelp.gov
+    - fedezfile.gov
     - fedinfo.gov
     - fedinvest.gov
-    - fedjobs.gov
     - fedpartnership.gov
     - fedramp.gov
+    - fedres.gov
+    - fedsfeedfamilies.gov
     - fedshirevets.gov
+    - feedthefuture.gov
     - fegli.gov
     - fehrm.gov
     - fema.gov
@@ -351,6 +404,7 @@ domains:
     - firstrespondertraining.gov
     - fishwatch.gov
     - fitness.gov
+    - fleet.gov
     - fleta.gov
     - fletc.gov
     - flightrights.gov
@@ -373,16 +427,25 @@ domains:
     - fosteringthefuture.gov
     - fosteringthefuturetogether.gov
     - fpc.gov
+    - fpdf.gov
     - fpds.gov
     - fpisc.gov
+    - fpki-lab.gov
+    - fpki.gov
+    - fraho.gov
+    - fraud.gov
     - frb.gov
     - frc.gov
     - freedom.gov
+    - frs.gov
     - frtib.gov
+    - frtibtest.gov
     - frtr.gov
+    - fruitsandveggiesmatter.gov
     - fsafeds.gov
     - fsd.gov
     - fsgb.gov
+    - fso.gov
     - fsoc.gov
     - fsrs.gov
     - ftc.gov
@@ -399,10 +462,12 @@ domains:
     - getinternet.gov
     - getsmartaboutdrugs.gov
     - ginniemae.gov
-    - girlshealth.gov
+    - givecfc.gov
+    - glnpo.gov
     - globalentry.gov
     - globalhealth.gov
     - globe.gov
+    - glri.gov
     - gmta.gov
     - go.gov
     - gobiernousa.gov
@@ -410,8 +475,8 @@ domains:
     - goes-r.gov
     - goldwaterinternship.gov
     - goldwaterscholarship.gov
+    - golearn.gov
     - goodjobs.gov
-    - governmentjobs.gov
     - govloans.gov
     - gps.gov
     - grants.gov
@@ -431,6 +496,7 @@ domains:
     - healthcare.gov
     - healthdata.gov
     - healthfinder.gov
+    - healthindicators.gov
     - healthit.gov
     - healthycompetition.gov
     - healthypeople.gov
@@ -466,12 +532,14 @@ domains:
     - hydrogen.gov
     - iad.gov
     - iaf.gov
+    - iarpa-ideas.gov
     - iarpa.gov
     - iat.gov
     - iawg.gov
     - ibab.gov
     - ibb.gov
     - ibwc.gov
+    - ic.gov
     - ic3.gov
     - icams-portal.gov
     - ice.gov
@@ -485,11 +553,14 @@ domains:
     - idmanagement.gov
     - iedison.gov
     - ignet.gov
+    - igorville.gov
     - ihs.gov
     - imls.gov
     - indianaffairs.gov
+    - inel.gov
     - informationliteracy.gov
     - inl.gov
+    - innovation.gov
     - insurekidsnow.gov
     - integrity.gov
     - intel.gov
@@ -506,26 +577,35 @@ domains:
     - iprcenter.gov
     - irs.gov
     - irsauctions.gov
+    - irsnet.gov
     - irssales.gov
     - irsvideos.gov
     - ise.gov
+    - isotope.gov
     - isotopes.gov
+    - istac.gov
     - itdashboard.gov
     - its.gov
     - iwtsd.gov
     - jamesmadison.gov
+    - jccbi.gov
     - jccs.gov
+    - jcode.gov
     - jem.gov
     - jfklibrary.gov
     - jimmycarterlibrary.gov
     - jobcorps.gov
     - joinamericorps.gov
+    - jpo.gov
     - juntos.gov
     - jusfc.gov
+    - justauth.gov
     - justice.gov
     - justthinktwice.gov
     - jwod.gov
+    - kennedy-center.gov
     - know2protect.gov
+    - labor.gov
     - lacoast.gov
     - landfire.gov
     - landimaging.gov
@@ -539,9 +619,11 @@ domains:
     - learndoj.gov
     - leo.gov
     - lep.gov
+    - lfs.gov
     - listo.gov
     - live.gov
     - llnl.gov
+    - lmvsci.gov
     - login.gov
     - longtermcare.gov
     - lowerdrugcosts.gov
@@ -551,17 +633,20 @@ domains:
     - luca-appeals.gov
     - madeinamerica.gov
     - maha.gov
+    - mail.gov
     - manufacturing.gov
     - marinecadastre.gov
     - max.gov
     - mbda.gov
     - mcc.gov
     - mcctest.gov
+    - mds.gov
     - medicaid.gov
     - medicalcountermeasures.gov
     - medicamentosbajoprecio.gov
     - medicare.gov
     - medlineplus.gov
+    - menopause.gov
     - mentalhealth.gov
     - mentor.gov
     - merrychristmas.gov
@@ -572,21 +657,26 @@ domains:
     - mimm.gov
     - mitigationcommission.gov
     - mlkday.gov
+    - mma.gov
     - mmc.gov
+    - mms.gov
     - moms.gov
     - moneyfactory.gov
     - moneyfactorystore.gov
+    - mortgagetranslations.gov
     - mrlc.gov
     - msb.gov
     - msha.gov
     - mspb.gov
     - mtbs.gov
+    - mtmc.gov
     - mycreditunion.gov
     - myfdic.gov
     - myira.gov
     - mymoney.gov
     - myplate.gov
     - mytreasury.gov
+    - myusps.gov
     - nafri.gov
     - nagb.gov
     - namus.gov
@@ -594,24 +684,33 @@ domains:
     - nara.gov
     - nasa.gov
     - nasaforce.gov
+    - nationalbank.gov
     - nationalbankhelp.gov
+    - nationalbanknet.gov
     - nationalmap.gov
     - nationalresourcedirectory.gov
     - nationalservice.gov
     - nationsreportcard.gov
     - navycash.gov
+    - nbc.gov
     - nbrc.gov
     - nccs.gov
     - ncd.gov
+    - ncifcrf.gov
     - ncirc.gov
     - ncix.gov
     - ncjrs.gov
+    - ncmms.gov
+    - nco.gov
     - ncpc.gov
+    - ncrc.gov
     - ncsc.gov
     - nctc.gov
     - ncua.gov
+    - nds.gov
     - ndstudio.gov
     - nea.gov
+    - neglecteddiseases.gov
     - neh.gov
     - nehrp.gov
     - nemi.gov
@@ -619,6 +718,7 @@ domains:
     - nersc.gov
     - neup.gov
     - nextlegends.gov
+    - nfpors.gov
     - nga.gov
     - nhtsa.gov
     - nic.gov
@@ -644,27 +744,35 @@ domains:
     - nrc-gateway.gov
     - nrc.gov
     - nrd.gov
+    - nrelhub.gov
     - nro.gov
+    - nrpo.gov
+    - ns.gov
     - nsa.gov
     - nsep.gov
     - nsf.gov
     - nsopw.gov
     - ntia.gov
     - ntis.gov
+    - ntrc.gov
     - ntsb.gov
     - nuclear.gov
     - nutrition.gov
     - nvtc.gov
     - nwbc.gov
     - nwcg.gov
+    - nwirp.gov
     - nwtrb.gov
     - oasis.gov
     - obamalibrary.gov
     - obamawhitehouse.gov
+    - ocb.gov
     - occ.gov
     - occhelps.gov
+    - occnet.gov
     - odci.gov
     - odni.gov
+    - oea.gov
     - ofia.gov
     - oge.gov
     - ojjdp.gov
@@ -672,11 +780,13 @@ domains:
     - oldcc.gov
     - omb.gov
     - ondcp.gov
+    - oneaftac.gov
     - onguardonline.gov
     - onhir.gov
     - onlyfarms.gov
     - onrr.gov
     - opensource.gov
+    - opic.gov
     - opioids.gov
     - opm.gov
     - opportunityzones.gov
@@ -685,8 +795,12 @@ domains:
     - ornl.gov
     - osac.gov
     - osc.gov
+    - oscnet.gov
+    - osde.gov
+    - osdls.gov
     - osha.gov
     - oshrc.gov
+    - osis.gov
     - osmre.gov
     - osti.gov
     - ostp.gov
@@ -695,15 +809,19 @@ domains:
     - ovc.gov
     - ovcttac.gov
     - oversight.gov
-    - pandemicflu.gov
+    - owc.gov
+    - pac.gov
     - pandemicoversight.gov
     - papahanaumokuakea.gov
+    - passport.gov
     - passports.gov
     - patriotbonds.gov
     - pay.gov
     - paymentaccuracy.gov
     - pbgc.gov
     - pbrb.gov
+    - pcah.gov
+    - pci.gov
     - pclob.gov
     - peacecorps.gov
     - peacecorpsoig.gov
@@ -715,6 +833,10 @@ domains:
     - pic.gov
     - piedrasblancas.gov
     - pif.gov
+    - pitc.gov
+    - pitctestdomain.gov
+    - pki-lab.gov
+    - pki.gov
     - plainlanguage.gov
     - pmf.gov
     - pmi.gov
@@ -722,9 +844,14 @@ domains:
     - pnnl.gov
     - poolsafely.gov
     - poolsafety.gov
+    - postoffice.gov
+    - power2prevent.gov
     - ppms.gov
     - pppl.gov
+    - pppo.gov
     - prc.gov
+    - preprodfan.gov
+    - preserveamerica.gov
     - presidentialinnovationfellows.gov
     - presidentialserviceawards.gov
     - presidio.gov
@@ -737,13 +864,18 @@ domains:
     - productofusa.gov
     - projectsafechildhood.gov
     - projectsafeneighborhoods.gov
+    - prosperafrica.gov
     - protectyourmove.gov
     - psa.gov
     - psc.gov
     - pscr.gov
+    - psd.gov
     - psob.gov
+    - psup.gov
     - ptf.gov
+    - ptt.gov
     - pubmed.gov
+    - pubservices.gov
     - purchasing.gov
     - qatesttwai.gov
     - quantum.gov
@@ -760,6 +892,7 @@ domains:
     - recordsmanagement.gov
     - recoverymonth.gov
     - recreation.gov
+    - reentry.gov
     - reginfo.gov
     - regulations.gov
     - relocatefeds.gov
@@ -770,8 +903,11 @@ domains:
     - restorethegulf.gov
     - rideelectric.gov
     - rivers.gov
+    - rl.gov
     - robodeidentidad.gov
     - rocis.gov
+    - rpa.gov
+    - rpo.gov
     - rrb.gov
     - rural.gov
     - sac.gov
@@ -800,16 +936,18 @@ domains:
     - scidac.gov
     - science.gov
     - sciencebase.gov
-    - scijinks.gov
     - scrc.gov
     - screwworm.gov
     - sdr.gov
+    - seafood.gov
     - search.gov
     - sec.gov
     - secretservice.gov
     - section508.gov
+    - securitytestfan.gov
     - seguridadconsumidor.gov
     - segurosocial.gov
+    - seized.gov
     - selectagents.gov
     - selectusa.gov
     - semiconductors.gov
@@ -818,14 +956,16 @@ domains:
     - servicemembers.gov
     - sftool.gov
     - sharetheroadsafely.gov
+    - si.gov
+    - sicenter.gov
     - sierrawild.gov
+    - siexports.gov
     - sigpr.gov
     - simplereport.gov
     - sji.gov
     - slgs.gov
     - smart.gov
     - smartcheck.gov
-    - smartgrid.gov
     - smokefree.gov
     - sns.gov
     - soarc.gov
@@ -851,10 +991,13 @@ domains:
     - stopransomware.gov
     - studentaid.gov
     - studentloans.gov
+    - supervisioncentral.gov
+    - supportfan.gov
     - surgeongeneral.gov
     - sustainability.gov
     - sworm.gov
     - swpa.gov
+    - swpc.gov
     - symbols.gov
     - taaps.gov
     - tak.gov
@@ -869,6 +1012,7 @@ domains:
     - therealcost.gov
     - thisfreelife.gov
     - tigta.gov
+    - tigtanet.gov
     - time.gov
     - tobacco.gov
     - together.gov
@@ -878,10 +1022,12 @@ domains:
     - trade.gov
     - trafficsafetymarketing.gov
     - trainingproviderresults.gov
+    - transparency.gov
     - transportation.gov
     - treas.gov
     - treaslockbox.gov
     - treasury.gov
+    - treasuryauction.gov
     - treasuryauctions.gov
     - treasurydirect.gov
     - treasuryecm.gov
@@ -892,27 +1038,33 @@ domains:
     - trumanlibrary.gov
     - trumpaccounts.gov
     - trumpcard.gov
+    - trumpgoldcard.gov
     - trumpira.gov
+    - trumpjobs.gov
     - trumplibrary.gov
     - trumprx.gov
+    - trumptv.gov
     - trumpwhitehouse.gov
     - tsa.gov
     - tsc.gov
     - tsp.gov
+    - tsptest.gov
     - tsunami.gov
     - tswg.gov
     - ttb.gov
     - ttbonline.gov
     - ttlplus.gov
     - tva.gov
+    - tvaoig.gov
     - twai.gov
+    - ucia.gov
     - udall.gov
+    - ugov.gov
     - ui.gov
     - ukraineoversight.gov
     - unemployment.gov
     - unicor.gov
     - unionreports.gov
-    - unlocktalent.gov
     - unnpp.gov
     - unrpnet.gov
     - urbanwaters.gov
@@ -929,8 +1081,10 @@ domains:
     - usap.gov
     - usaspending.gov
     - usastaffing.gov
+    - usbm.gov
     - usbr.gov
     - usccr.gov
+    - uscg.gov
     - uscirf.gov
     - uscis.gov
     - usconsulate.gov
@@ -940,21 +1094,27 @@ domains:
     - usdfc.gov
     - usdigitalservice.gov
     - usdoj.gov
+    - usdoscloud.gov
     - usds.gov
     - usembassy.gov
     - usgeo.gov
+    - usgovdod.gov
     - usgs.gov
     - ushmm.gov
     - usicecenter.gov
     - usich.gov
     - usidfc.gov
+    - usip.gov
     - usitc.gov
+    - usitcoig.gov
     - usmarshals.gov
     - usmint.gov
     - usmission.gov
     - usphs.gov
     - uspis.gov
     - usps.gov
+    - uspsinformeddelivery.gov
+    - uspsinnovates.gov
     - uspsoig.gov
     - uspto.gov
     - ussemiquincentennial.gov
@@ -990,16 +1150,22 @@ domains:
     - wapa.gov
     - war.gov
     - wartimecontracting.gov
+    - washington300.gov
     - waste.gov
     - weather.gov
     - webharvest.gov
     - wh.gov
+    - wh28olympics.gov
     - whaging.gov
     - whatcanyoudocampaign.gov
+    - whcs.gov
+    - whes.gov
     - whistleblower.gov
     - whistleblowers.gov
     - whitehouse.gov
     - whitehouseconferenceonaging.gov
+    - whitehousefellows.gov
+    - whms.gov
     - why.gov
     - wildfire.gov
     - wizard.gov
@@ -1007,8 +1173,10 @@ domains:
     - womenshealth.gov
     - workcenter.gov
     - worker.gov
+    - workplace.gov
     - wrp.gov
     - wwtg.gov
     - xd.gov
+    - ymp.gov
     - youth.gov
     - youthrules.gov

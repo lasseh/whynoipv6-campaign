@@ -2,55 +2,148 @@ title: US Legislative and Judicial Branch
 description: US Congress, the federal courts and legislative branch agencies, which OMB Memorandum M-21-07 leaves untouched while ordering every executive agency onto IPv6.
 uuid: 92693d47-7b50-4aa4-a2da-9d8931d0aab2
 domains:
+    - adams.gov
+    - africanamericanhistorymonth.gov
+    - america250.gov
+    - americanmemory.gov
+    - americaslibrary.gov
     - aoc.gov
     - aocoig.gov
     - asianpacificheritage.gov
+    - assistantdemocraticleader.gov
+    - bankruptcy.gov
     - blackhistorymonth.gov
+    - capital.gov
+    - capitalgiftshop.gov
+    - capitol.gov
+    - capitolgiftshop.gov
+    - cavc.gov
     - cbo.gov
     - cbonews.gov
     - ccb.gov
+    - cecc.gov
+    - coil.gov
+    - compliance.gov
     - congress.gov
+    - congressionaldirectory.gov
+    - congressionalrecord.gov
     - copyright.gov
+    - copyrightclaimsboard.gov
     - crb.gov
+    - crs.gov
+    - csce.gov
     - currencyreader.gov
+    - currencyreaderapplication.gov
+    - democraticleader.gov
+    - democraticwhip.gov
+    - democrats.gov
+    - dems.gov
     - digitalpreservation.gov
     - digitizationguidelines.gov
     - ecfr.gov
+    - eseclab.gov
     - fasab.gov
+    - fd.gov
     - fdlp.gov
+    - fdsys.gov
+    - federalcourts.gov
+    - federalprobation.gov
     - federalregister.gov
+    - federalrules.gov
+    - fedreg.gov
     - fjc.gov
     - gao.gov
+    - gaoinnovation.gov
+    - gaoinnovationlab.gov
     - gaoinnovations.gov
+    - gaonet.gov
+    - gop.gov
+    - gopleader.gov
+    - gopwhip.gov
     - govinfo.gov
     - gpo.gov
+    - gpodev.gov
     - hispanicheritagemonth.gov
     - house.gov
+    - housecalendar.gov
+    - housecommunications.gov
+    - housed.gov
     - housedemocrats.gov
+    - housedems.gov
+    - houselive.gov
+    - housenewsletters.gov
     - jct.gov
+    - jewishheritage.gov
     - jewishheritagemonth.gov
+    - judicialconference.gov
+    - law.gov
+    - lctl.gov
     - lda.gov
+    - libraryofcongress.gov
+    - lis.gov
+    - literacy.gov
     - loc.gov
+    - loctest.gov
+    - loctps.gov
     - macpac.gov
+    - majorityleader.gov
+    - majoritywhip.gov
     - medpac.gov
+    - minoritywhip.gov
     - nativeamericanheritagemonth.gov
     - ocwr.gov
+    - ofr.gov
+    - openworld.gov
     - pacer.gov
     - ppdcecc.gov
+    - presidentialdocuments.gov
     - read.gov
+    - republicanleader.gov
+    - republicans.gov
+    - republicanwhip.gov
+    - sc-us.gov
+    - scinet-test.gov
+    - scinet.gov
+    - scus.gov
     - scuspd.gov
     - section108.gov
+    - sen.gov
     - senate.gov
+    - senatecalendar.gov
     - speaker.gov
     - stennis.gov
+    - supreme-court.gov
     - supremecourt.gov
+    - supremecourtus.gov
+    - taxreform.gov
+    - thomas.gov
+    - tps.gov
+    - unitedstatescongress.gov
+    - usa250.gov
+    - usbankruptcy.gov
     - usbg.gov
+    - usc.gov
+    - uscapital.gov
+    - uscapitalgiftshop.gov
+    - uscapitol.gov
+    - uscapitolgiftshop.gov
+    - uscapitolgiftstore.gov
+    - uscapitolpolice.gov
     - uscavc.gov
     - uscc.gov
+    - uscirf.gov
+    - uscode.gov
+    - uscongress.gov
     - uscourts.gov
     - uscp.gov
+    - uscpoig.gov
     - usgovernmentmanual.gov
+    - ushouse.gov
+    - ushr.gov
+    - usprobation.gov
     - ussc.gov
+    - ussemiquincentennial.gov
     - ustaxcourt.gov
+    - visitthecapital.gov
     - visitthecapitol.gov
     - womenshistorymonth.gov

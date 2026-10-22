@@ -8,6 +8,8 @@ domains:
     - albionmaine.gov
     - albiontwpmi.gov
     - alconacounty.gov
+    - alexandercountyncvotes.gov
+    - algonac.gov
     - allencountyinvoters.gov
     - allenparkmi.gov
     - andovermaine.gov
@@ -18,13 +20,18 @@ domains:
     - arthurcountyne.gov
     - arvincsd.gov
     - aselectionoffice.gov
+    - ateres.gov
+    - ateresny.gov
     - auglaizetwpallencooh.gov
     - aurora-mn.gov
+    - austintownshipsanilacmi.gov
     - autraintownship.gov
     - azcleanelections.gov
     - baldwinmn.gov
     - baragacounty.gov
     - barstowca.gov
+    - bartoncountymo911.gov
+    - bastropvotes.gov
     - bayfieldcountywi.gov
     - bayvotesfl.gov
     - beaugrandtwpmi.gov
@@ -34,6 +41,7 @@ domains:
     - bedfordparkpd.gov
     - beltramicountymn.gov
     - bemidjitownship.gov
+    - bengaltownshipmi.gov
     - benningtonny.gov
     - benzoniatownship.gov
     - bergencountynj.gov
@@ -43,63 +51,84 @@ domains:
     - berneny.gov
     - bloomingtonelectionsil.gov
     - bluehilltownshipmn.gov
+    - boenyc.gov
     - bouldercountyvotes.gov
     - bourrettownship.gov
     - branchcounty.gov
     - brazoriacountyclerktx.gov
     - brightoncitymi.gov
     - bringitnc.gov
+    - broomfieldtwpmi.gov
     - browardtax.gov
     - browardvotes.gov
+    - browncountyohelections.gov
     - brownvillenebraska.gov
+    - brucetwpchippewami.gov
     - brulecounty.gov
     - brunswickncvotes.gov
     - bucoks.gov
     - buffalocitywi.gov
     - calcasieuclerk.gov
     - caldwellcosdmo.gov
+    - caldwellcountymo.gov
     - caldwellky.gov
     - calearkansas.gov
+    - caledoniatwpscmi.gov
     - canaseraga.gov
+    - candortownshipmn.gov
     - caribouid.gov
     - carrollcountyohioelections.gov
     - cartercountymt.gov
+    - caseycountyky.gov
     - caseycountysheriff.gov
     - cayugacounty.gov
     - cayugacountyda.gov
+    - cecilelectionboardmd.gov
+    - centertwpcarrolloh.gov
     - centrecountyvotes.gov
     - champaigncountyclerkil.gov
     - chandlerok.gov
     - chapmanvillewv.gov
     - charlesmixcounty.gov
+    - cherrytownshipmn.gov
     - cheshirect.gov
     - chesterottawami.gov
+    - cheyennecountyne.gov
     - chicagoelections.gov
     - chokiomn.gov
+    - chouteaucountymt.gov
     - chsvotes.gov
     - circuitclerkmarioncountyms.gov
     - cityofalmawi.gov
+    - cityofamador.gov
     - cityofantigo.gov
+    - cityofbangormi.gov
+    - cityofbellinghammn.gov
+    - cityofbranchar.gov
     - cityofchubbuck.gov
+    - cityofcolusa.gov
     - cityofcookmn.gov
     - cityofcrittendenky.gov
     - cityofcubamo.gov
     - cityofdavisonmi.gov
     - cityofdouglasshills.gov
+    - cityofedwardsvilleil.gov
     - cityofelkhorn.gov
     - cityofflippin.gov
     - cityoffordycear.gov
     - cityofgeronimo.gov
     - cityofittabena.gov
     - cityoflynnhaven.gov
+    - cityofmadisonmn.gov
     - cityofmarshfieldwi.gov
     - cityofmcneilar.gov
     - cityofmelrosemn.gov
     - cityofmequonwi.gov
     - cityofmesawa.gov
-    - cityofmiddletownky.gov
+    - cityofmorrillks.gov
     - cityofnorphlet.gov
     - cityofpaynesville.gov
+    - cityofprotectionks.gov
     - cityofracinewi.gov
     - cityofsaginawmi.gov
     - cityofwalnutridge.gov
@@ -107,9 +136,11 @@ domains:
     - clayelections.gov
     - claytontownshipcrawfordcowi.gov
     - clerkjeffcoco.gov
+    - cmvny.gov
     - coburgoregon.gov
     - coldspringstownshipmi.gov
     - colfaxtwpmecosta.gov
+    - collegetownshipoh.gov
     - collier.gov
     - colliervotes.gov
     - columbustwpmi.gov
@@ -121,11 +152,18 @@ domains:
     - coshoctoncounty.gov
     - cotterar.gov
     - cottlecountytx.gov
+    - croswellmi.gov
     - cumberlandcountyclerknj.gov
+    - custercountyok.gov
     - da17colorado.gov
     - dadecountymo.gov
+    - dallascountytx.gov
+    - danbytownshipmi.gov
     - daytonmn.gov
+    - dcboe.gov
     - delcony.gov
+    - delnortecounty.gov
+    - delran.gov
     - denmarktownshipmi.gov
     - dentonmt.gov
     - detourmi.gov
@@ -149,22 +187,26 @@ domains:
     - emmetttwpstclairmi.gov
     - epcountyvotestx.gov
     - eriecountycouncilpa.gov
+    - eriecountyohioboe.gov
     - escambiavotes.gov
     - fairfieldcountyohioelections.gov
     - falllaketownshipmn.gov
     - falloncountymt.gov
     - fannetttwpconstables.gov
     - faribaultcountymn.gov
+    - farmingtonms.gov
     - farmingtonwashcowi.gov
     - fayettekyclerk.gov
     - fayettetx.gov
     - felchtownship.gov
     - flaglerelections.gov
+    - flaglersheriff.gov
     - floridaelectionwatch.gov
     - floydcountyin.gov
     - fosterok.gov
     - franklincountyar.gov
     - franklincountyks.gov
+    - franklincountytx.gov
     - franklincountytxelections.gov
     - freeborncountymn.gov
     - fremontcountyclerkco.gov
@@ -174,16 +216,22 @@ domains:
     - gadsdensoefl.gov
     - garfieldcountymt.gov
     - garfieldtwpmcmi.gov
+    - garlandcountyarvote.gov
+    - gentrypubliclibraryar.gov
+    - georgetownpolkcowi.gov
     - gilmersheriffga.gov
     - goldenvalleymt.gov
     - govotecolorado.gov
+    - govotehamiltontn.gov
     - govotetn.gov
     - govoteweakley.gov
     - grandlaketownship.gov
     - granttwpmecostami.gov
     - greatneckvillage.gov
+    - greenlaketwpmi.gov
     - greenwoodslcmn.gov
     - greenwoodtwpcolumbiacopa.gov
+    - greggcountyvotes.gov
     - hagartownship.gov
     - haliwa-saponi.gov
     - hamiltonvotesfl.gov
@@ -193,11 +241,16 @@ domains:
     - handcountysd.gov
     - hansoncountysd.gov
     - harfordvotes.gov
+    - harriscountyclerk.gov
     - hartlandvt.gov
     - haynesvilleme.gov
     - hayscountytx.gov
     - hccoky.gov
+    - hd1mohave.gov
+    - henrycomo.gov
     - hernandovotes.gov
+    - herseytwpmi.gov
+    - hillcountymt.gov
     - hillsboroughnj.gov
     - holmdel.gov
     - holmdelpolice.gov
@@ -207,17 +260,27 @@ domains:
     - hoytlakesmn.gov
     - hubbardcounty.gov
     - hvcoksvote.gov
+    - iavoters.gov
     - idahovotes.gov
+    - ilsecurechoice.gov
+    - indianabiz.gov
+    - indianadealer.gov
+    - indianamoneyquest.gov
+    - indtwpmi.gov
     - ioniatownshipmi.gov
     - iowacountywi.gov
+    - jackmanme.gov
+    - jacksoncountyga.gov
     - jacksoncountymn.gov
     - jacksontownshipofmorganco.gov
     - jasperfl.gov
     - jbcountymt.gov
     - jeffcotxvotes.gov
+    - jeffersoncountykyclerk.gov
     - jeffersoncountytx.gov
     - jeffersontown-greenwi.gov
     - jeffersontwphcmi.gov
+    - jeffparishclerk.gov
     - jerseycountyclerk-il.gov
     - jimwellscountyelections.gov
     - joincwcmn.gov
@@ -239,14 +302,18 @@ domains:
     - ksvoterinfo.gov
     - laclabelle-wi.gov
     - lakecountymn.gov
+    - lakecrystalmn.gov
     - laketownshiplcmi.gov
     - lakevotes.gov
     - lakewoodtownshipmn.gov
     - lamarcountytx.gov
+    - landercountynvelections.gov
+    - lanierelections.gov
     - lansingvotes.gov
     - lapaz.gov
     - laurelhollowny.gov
     - lavote.gov
+    - lawrencecountyboe-ohio.gov
     - leecountyiowa.gov
     - leetownshipmidlandmi.gov
     - leonvotes.gov
@@ -256,14 +323,18 @@ domains:
     - libertycountytx.gov
     - lincolncountymn.gov
     - lincolncountymt.gov
+    - lincolncountywaelections.gov
+    - lincolnecwi.gov
     - lincolnny.gov
     - linncountyelections-ia.gov
     - linwoodtownshipmn.gov
     - lisbonmaine.gov
     - littlevalleyny.gov
     - livingstontownshipmi.gov
+    - locketwpmi.gov
     - logancoarcbec.gov
     - loraincountyengineer.gov
+    - loraincountyprosecutor.gov
     - loraincountytreasurer.gov
     - lorettomn.gov
     - losalamosnm.gov
@@ -274,41 +345,53 @@ domains:
     - lunacounty.gov
     - lymannh.gov
     - lyonstownshipmi.gov
+    - maconbibbelections.gov
     - macoupinvotes.gov
     - madisoncountyid.gov
     - madisoncountyvotesal.gov
     - mahnomencounty.gov
     - mahomettwp.gov
     - malibu.gov
+    - manchestertownshipmi.gov
     - mapleplainmn.gov
     - marbletown.gov
     - maricoparecorder.gov
+    - marioncountyal.gov
     - marioncountytx.gov
     - mariontnvotes.gov
     - marshallcountymn.gov
     - martincountymn.gov
     - martinvotes.gov
     - masoncountywaelections.gov
+    - masontwparenacco.gov
     - matadortx.gov
     - mauicountyvotes.gov
+    - mayescountyok.gov
     - mayesville.gov
     - mcdowellcountyncboe.gov
     - mchenrycountyclerkil.gov
     - mchenrycountynd.gov
+    - mcmechenwv.gov
     - medinatownshipmi.gov
     - merritttownship.gov
     - miamidade.gov
     - middleburyct.gov
+    - middletonccoh.gov
+    - millercountyclerkar.gov
     - millstwpogemawmi.gov
     - miltontownshipmi.gov
     - mindentownship-mn.gov
+    - mineralcountymt.gov
     - miottawavotes.gov
     - missoulavotes.gov
     - mnvotes.gov
     - monmouthcountyvotes.gov
+    - monongaliacountyclerk.gov
+    - monroechartertwpmi.gov
     - montcalmtownship.gov
     - montcopavotes.gov
     - montgomeryvotesal.gov
+    - mooretx.gov
     - mooselaketwpcarltoncomn.gov
     - moracounty.gov
     - moracountysheriff.gov
@@ -316,16 +399,22 @@ domains:
     - morrowcountyor.gov
     - mprtx.gov
     - mtelectionresults.gov
+    - mtrules.gov
+    - muellertownshipmi.gov
     - multnomah.gov
     - multnomahvotes.gov
     - munseypark.gov
     - munsontwpoh.gov
     - musselshellcounty.gov
+    - myilsavings.gov
     - myvotect.gov
+    - nacvotes.gov
     - napacounty.gov
     - nashvillestrongbabies.gov
     - ncsbe.gov
     - nesscountyks.gov
+    - newavontownship.gov
+    - newtoncountysheriffar.gov
     - newyorkmillsny.gov
     - nezpercecountyelections.gov
     - nmvote.gov
@@ -336,6 +425,7 @@ domains:
     - norwalkwi.gov
     - nsmithfieldpdri.gov
     - nunakauyarmiut.gov
+    - nyvotes.gov
     - oaklawntownship-mn.gov
     - ocfelections.gov
     - ocvote.gov
@@ -348,9 +438,14 @@ domains:
     - osagecountymo.gov
     - osceolacountymi.gov
     - osceolane.gov
+    - oshtemo.gov
+    - ossineketwpmi.gov
     - ovidtownshipccmi.gov
     - oxfordtwpmi.gov
     - ozarkcounty.gov
+    - pacificcountywa.gov
+    - palmbeachelections.gov
+    - palmbeachvotes.gov
     - parishvilleny.gov
     - parkcountymt.gov
     - pascovotes.gov
@@ -364,6 +459,7 @@ domains:
     - pettisclerk.gov
     - pickensscelections.gov
     - placercountyelections.gov
+    - plainsboronj.gov
     - plymouthrockwi.gov
     - plymouthtownutah.gov
     - polkelectionia.gov
@@ -375,10 +471,14 @@ domains:
     - prestonct.gov
     - princetown.gov
     - pulaskiclerkar.gov
+    - putnamct.gov
+    - raytwpmi.gov
     - redfordtwp.gov
     - registertovoteflorida.gov
     - registertovotenv.gov
     - resorttownship.gov
+    - reweywi.gov
+    - rigatownshipmi.gov
     - rioblanco.gov
     - riversideca.gov
     - riversidesheriff.gov
@@ -386,9 +486,11 @@ domains:
     - rockmn.gov
     - rollintownship.gov
     - roseaucountymn.gov
+    - russelltwpoh.gov
     - saginawcountyvotes.gov
     - sandstownshipmi.gov
     - sanjuancountyut.gov
+    - santabarbaracountyassessor.gov
     - sarasotavotes.gov
     - savagemn.gov
     - scelectionnet.gov
@@ -406,7 +508,12 @@ domains:
     - silvercreekmnlakeco.gov
     - sjcindiana.gov
     - slovote.gov
+    - smithcountyelectiontn.gov
+    - smithcountykansas.gov
+    - smythcounty.gov
     - soecharlottecountyfl.gov
+    - somersetcountypa.gov
+    - sosin.gov
     - southamptonvillage.gov
     - southingtonct.gov
     - springdaletownshipmi.gov
@@ -423,8 +530,10 @@ domains:
     - stoddardcountyclerk.gov
     - strongsprairie.gov
     - sullivantownshipmi.gov
+    - summitbcmn.gov
     - summitcountyutah.gov
     - sumnercountytnjc.gov
+    - sussexcountyclerknj.gov
     - sylvantownshipmn.gov
     - taliaferrocountyga.gov
     - tangivotes.gov
@@ -458,11 +567,15 @@ domains:
     - townoffreedomocwi.gov
     - townofgorhamny.gov
     - townofgraftonny.gov
+    - townofhamptonburgh.gov
     - townofharmonyrc.gov
     - townofharpersfield.gov
+    - townofhickorygrovewi.gov
     - townofhighlandiowacowi.gov
     - townofkellywi.gov
     - townofkingwi.gov
+    - townofknight.gov
+    - townoflawrenceny.gov
     - townoflewisecny.gov
     - townofleydenny.gov
     - townofmarathonny.gov
@@ -477,6 +590,7 @@ domains:
     - townofrosendaleny.gov
     - townofshelbywi.gov
     - townofsiouxcreek.gov
+    - townofsophia.gov
     - townofstaffordny.gov
     - townofswansisland.gov
     - townoftheplainsvirginia.gov
@@ -489,9 +603,11 @@ domains:
     - townofwheatonwi.gov
     - townofwinter.gov
     - townsendmaclerk.gov
+    - transylvaniacounty.gov
     - twnofsumpter.gov
     - ucncboe.gov
     - uintacountywy.gov
+    - unadillatwpmi.gov
     - unioncountyncelections.gov
     - unioncountysd.gov
     - unkira.gov
@@ -506,11 +622,13 @@ domains:
     - villageofcountryclubmo.gov
     - villageofdodgene.gov
     - villageofendeavor.gov
+    - villageofettrickwi.gov
     - villageofhamburgny.gov
     - villageofholley.gov
     - villageofminoa.gov
     - villageofnassau.gov
     - villageofnewhempstead.gov
+    - villageoftennyson.gov
     - villageofyuba.gov
     - vivote.gov
     - volusiaelections.gov
@@ -522,6 +640,7 @@ domains:
     - votechestercountytn.gov
     - votecitrus.gov
     - voteclaycountymo.gov
+    - voteclaycountytx.gov
     - votecolumbiafl.gov
     - votedavidsoncountync.gov
     - votedenton.gov
@@ -535,6 +654,7 @@ domains:
     - votehighlands.gov
     - votehillsborough.gov
     - voteidaho.gov
+    - voteindiana.gov
     - voteindianriver.gov
     - votejacksonfl.gov
     - votekansas.gov
@@ -557,6 +677,7 @@ domains:
     - votepulaskiar.gov
     - voteputnamflorida.gov
     - voterockfordil.gov
+    - votesafein.gov
     - votesantarosa.gov
     - votescotttn.gov
     - voteseminole.gov
@@ -568,28 +689,38 @@ domains:
     - votewa.gov
     - votewalton.gov
     - voteyorksc.gov
+    - warrencountymo.gov
     - wascocountyor.gov
     - washburnmo.gov
     - washcoclerkmo.gov
     - washingtoncountymdvotes.gov
+    - watertowntownshiptuscolami.gov
     - waverlytownship-vbcmi.gov
     - wcsoe.gov
     - weberelections.gov
+    - weld-maine.gov
     - weldvotes.gov
     - westbridgewater.gov
     - westwindsortwp.gov
     - wewokaok.gov
     - whatcomcounty.gov
+    - wheelercountyor.gov
     - whitecountytnvotes.gov
     - whiteoaktwpmi.gov
     - whitesidecountyil-elections.gov
+    - whitinghamvt.gov
     - whitneytownship.gov
     - wilcoxtownshipmi.gov
     - willacy.gov
     - willcountyclerk.gov
+    - windommn.gov
     - winthropma.gov
     - winthropmaine.gov
     - wirtcountywv.gov
+    - woodridgeny.gov
+    - woodwardcounty.gov
+    - workscelections.gov
     - wrightcountymn.gov
     - wycovoteskck.gov
     - yavapaivotes.gov
+    - youngharrisga.gov
