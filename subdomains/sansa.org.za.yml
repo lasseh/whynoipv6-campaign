@@ -1,0 +1,9 @@
+subdomains:
+  - api.swc
+  - catalogue
+  - desa
+  - kids
+  - portal.swc
+  - sandims
+  - spaceweather
+  - support

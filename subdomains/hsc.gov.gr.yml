@@ -1,0 +1,6 @@
+subdomains:
+  - data-access.spacehub
+  - end-user-docs.spacehub
+  - iam.spacehub
+  - stac-catalogue.spacehub
+  - ui.spacehub
